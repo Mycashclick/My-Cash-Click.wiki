@@ -1,0 +1,2 @@
+![Winter sale](file:///C:/Users/Admin/Downloads/WhatsApp%20Image%202018-11-27%20at%206.09.04%20PM.jpeg)
+Stay warm with the #Softest_Styles out here! Discover unique winter accessories at [My Cash Click](http://mycashclick.com/) including the seasons newest arrivals. Sign up free for getting more offers and cashback.
